@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f3d57" />
+  <title>بوابة الاجتماعيات الثالثة إعدادي | الأستاذ أحمد بوعمود</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap');
+    :root{
+      --bg:#f6efe4; --bg2:#fffaf1; --ink:#17212b; --muted:#65758a; --primary:#0f3d57; --primary2:#176b87;
+      --accent:#d97904; --gold:#f3b13f; --green:#1f9d6a; --red:#d94848; --card:rgba(255,255,255,.78);
+      --line:rgba(15,61,87,.14); --shadow:0 24px 70px rgba(15,61,87,.16); --radius:26px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tajawal,Arial,sans-serif;background:
+      radial-gradient(circle at top right, rgba(243,177,63,.35), transparent 28rem),
+      radial-gradient(circle at 10% 10%, rgba(23,107,135,.18), transparent 24rem),
+      linear-gradient(135deg,var(--bg),#fff);color:var(--ink);min-height:100vh}
+    a{color:inherit;text-decoration:none} button,input{font-family:inherit}
+    .app{width:min(1180px,92vw);margin:auto;padding:22px 0 46px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:8px 0 18px;position:sticky;top:0;z-index:20;padding:12px 0;backdrop-filter:blur(14px)}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,var(--primary),var(--primary2));display:grid;place-items:center;color:white;font-weight:900;box-shadow:0 14px 38px rgba(15,61,87,.25);position:relative;overflow:hidden}.logo:after{content:"";position:absolute;width:50px;height:50px;border:1px solid rgba(255,255,255,.25);border-radius:50%;right:-12px;bottom:-12px}.brand h1{font-size:1.1rem;margin:0;font-weight:900}.brand span{display:block;color:var(--muted);font-size:.86rem;margin-top:3px}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{background:rgba(255,255,255,.72);border:1px solid var(--line);padding:10px 14px;border-radius:999px;font-weight:800;color:var(--primary)}
+    .hero{display:grid;grid-template-columns:1.16fr .84fr;gap:22px;align-items:stretch;margin-top:14px}.hero-card{background:linear-gradient(135deg,rgba(15,61,87,.98),rgba(23,107,135,.93));color:#fff;border-radius:34px;padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden;min-height:370px}.hero-card:before{content:"";position:absolute;inset:auto -70px -90px auto;width:310px;height:310px;border-radius:50%;background:rgba(243,177,63,.23)}.hero-card:after{content:"";position:absolute;top:-65px;left:-55px;width:220px;height:220px;border-radius:50%;border:34px solid rgba(255,255,255,.07)}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);padding:8px 13px;border-radius:999px;font-weight:800;color:#ffe1a3}.hero h2{font-size:clamp(2.1rem,5vw,4.2rem);line-height:1.04;margin:22px 0 14px;letter-spacing:-1px}.hero p{font-size:1.08rem;line-height:1.9;color:rgba(255,255,255,.88);max-width:720px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:16px;padding:13px 18px;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:.2s transform,.2s box-shadow}.btn:hover{transform:translateY(-2px)}.btn-main{background:linear-gradient(135deg,var(--gold),#ffcf75);color:#2d2109;box-shadow:0 12px 26px rgba(243,177,63,.25)}.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+    .side-panel{background:var(--card);border:1px solid var(--line);border-radius:34px;padding:24px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}.score-title{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:18px}.score-title h3{margin:0;font-size:1.25rem;color:var(--primary);font-weight:900}.badge{background:#fff3d7;color:#8a4f00;border:1px solid #ffd98b;padding:7px 10px;border-radius:999px;font-weight:900;font-size:.82rem}.metric{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:13px;border-radius:20px;background:rgba(15,61,87,.055);margin-bottom:10px}.metric b{font-size:1.4rem;color:var(--primary)}.metric span{color:var(--muted);font-weight:700}.mini-list{display:grid;gap:8px;margin-top:16px}.mini-list a{padding:12px 13px;border:1px solid var(--line);border-radius:18px;background:white;font-weight:800;display:flex;justify-content:space-between;align-items:center}.mini-list small{color:var(--accent);font-weight:900}
+    .toolbar{display:grid;grid-template-columns:1fr auto;gap:12px;margin:26px 0 16px}.search{position:relative}.search input{width:100%;border:1px solid var(--line);background:rgba(255,255,255,.82);box-shadow:0 12px 30px rgba(15,61,87,.08);border-radius:22px;padding:17px 52px 17px 18px;font-size:1rem;outline:none}.search .icon{position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--primary);font-size:1.2rem}.select{border:1px solid var(--line);background:#fff;border-radius:20px;padding:0 15px;font-weight:900;color:var(--primary);min-width:178px}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-weight:900;color:var(--primary);cursor:pointer}.chip.active{background:linear-gradient(135deg,var(--primary),var(--primary2));color:white;border-color:transparent;box-shadow:0 10px 22px rgba(15,61,87,.18)}
+    .section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 0 14px}.section-title h3{font-size:1.6rem;margin:0;color:var(--primary);font-weight:900}.section-title p{margin:5px 0 0;color:var(--muted);font-weight:700}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:26px;padding:20px;box-shadow:0 16px 42px rgba(15,61,87,.09);position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:240px}.card:before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--accent),var(--gold),var(--primary2))}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.site-icon{width:48px;height:48px;border-radius:17px;background:linear-gradient(135deg,rgba(23,107,135,.12),rgba(243,177,63,.2));display:grid;place-items:center;font-size:1.45rem}.card h4{font-size:1.14rem;margin:8px 0 8px;font-weight:900;color:var(--primary)}.card p{line-height:1.75;margin:0;color:#526276;font-weight:600}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.tag{font-size:.78rem;font-weight:900;padding:6px 9px;border-radius:999px;background:#f3f7f8;color:#31556a;border:1px solid rgba(15,61,87,.08)}.card-actions{margin-top:auto;display:flex;gap:8px;align-items:center}.open{flex:1;text-align:center;background:linear-gradient(135deg,var(--primary),var(--primary2));color:white;border-radius:15px;padding:12px;font-weight:900}.fav{width:45px;border-radius:15px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.1rem}.fav.saved{background:#fff3d7;border-color:#ffd074}.quality{font-weight:900;color:var(--green);font-size:.84rem}
+    .path{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.path-card{background:linear-gradient(135deg,#fff,rgba(255,255,255,.75));border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 16px 42px rgba(15,61,87,.08)}.path-card h4{margin:0 0 14px;color:var(--primary);font-size:1.2rem}.lessons{display:grid;gap:8px;counter-reset:lesson}.lesson{display:flex;gap:10px;align-items:flex-start;padding:11px;border-radius:16px;background:rgba(15,61,87,.045);font-weight:800}.lesson:before{counter-increment:lesson;content:counter(lesson);min-width:27px;height:27px;border-radius:10px;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:.8rem}.lesson small{display:block;color:var(--muted);font-weight:700;margin-top:3px}.teacher-zone{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.tool{background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 12px 32px rgba(15,61,87,.07)}.tool strong{display:block;color:var(--primary);font-size:1.05rem;margin-bottom:7px}.tool p{margin:0;color:var(--muted);line-height:1.7}.copybox{background:#0f2433;color:#e7f4f7;border-radius:24px;padding:18px;overflow:auto;direction:ltr;text-align:left;font-family:ui-monospace,Consolas,monospace;font-size:.88rem;line-height:1.65;border:1px solid rgba(255,255,255,.08)}
+    .empty{display:none;text-align:center;padding:38px;border-radius:26px;background:#fff;border:1px dashed var(--line);color:var(--muted);font-weight:800}.footer{margin-top:34px;background:linear-gradient(135deg,#0f3d57,#123144);color:#fff;border-radius:30px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer b{font-size:1.1rem}.footer span{color:rgba(255,255,255,.75)}
+    @media(max-width:900px){.hero,.path{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.teacher-zone{grid-template-columns:1fr}.toolbar{grid-template-columns:1fr}.select{height:54px}.nav{display:none}.hero-card{min-height:auto}}
+    @media(max-width:620px){.app{width:min(94vw,1180px)}.cards{grid-template-columns:1fr}.hero-card,.side-panel{border-radius:26px;padding:22px}.hero h2{font-size:2.15rem}.topbar{align-items:flex-start}.brand h1{font-size:1rem}.logo{width:48px;height:48px}.card{min-height:auto}.footer{align-items:flex-start}}
+    @media print{.topbar,.toolbar,.chips,.card-actions,.hero-actions,.footer{display:none}.hero,.cards,.path,.teacher-zone{grid-template-columns:1fr}.card,.hero-card,.side-panel,.path-card,.tool{box-shadow:none;background:white;color:black;border:1px solid #ddd}.app{width:100%;padding:0}.hero-card p,.hero-card h2,.hero-card .eyebrow{color:black}}
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="الرئيسية">
+        <div class="logo">3AC</div>
+        <div><h1>بوابة الاجتماعيات الذكية</h1><span>الثالثة إعدادي · إعداد الأستاذ أحمد بوعمود</span></div>
+      </a>
+      <nav class="nav"><a href="#resources">الموارد</a><a href="#regional">مسار الجهوي</a><a href="#teacher">فضاء الأستاذ</a><a href="#embed">الإدماج</a></nav>
+    </header>
+
+    <section id="top" class="hero">
+      <div class="hero-card">
+        <span class="eyebrow">✦ بوابة منتقاة وليست لائحة عشوائية</span>
+        <h2>كل ما يحتاجه تلميذ الثالثة إعدادي في الاجتماعيات… في مكان واحد.</h2>
+        <p>تطبيق أنيق لتوجيه التلاميذ بسرعة نحو الدروس، الملخصات، الفروض، الامتحانات الجهوية، الفيديوهات، وموارد الأستاذ. صُمّم ليُضاف مباشرة إلى موقعك ويعمل بسلاسة على الهاتف والحاسوب والسبورة التفاعلية.</p>
+        <div class="hero-actions"><a class="btn btn-main" href="#resources">ابدأ التصفح الآن</a><button class="btn btn-ghost" onclick="window.print()">طباعة لائحة الموارد</button></div>
+      </div>
+      <aside class="side-panel">
+        <div class="score-title"><h3>لوحة قيادة سريعة</h3><span class="badge">نسخة احترافية</span></div>
+        <div class="metric"><b id="totalSites">0</b><span>مورد تعليمي مفهرس</span></div>
+        <div class="metric"><b>6</b><span>مكونات: دروس، فروض، امتحانات، فيديوهات، جذاذات، رسمي</span></div>
+        <div class="metric"><b id="favCount">0</b><span>مواقع محفوظة في المفضلة على هذا الجهاز</span></div>
+        <div class="mini-list">
+          <a href="https://telmidtice.men.gov.ma/Home/ListCours?matiere=0018&nefstat=3A33142211&niveau=3A33" target="_blank" rel="noopener">المنصة الرسمية <small>فتح</small></a>
+          <a href="https://moutamadris.ma/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7/" target="_blank" rel="noopener">امتحانات جهوية مصححة <small>فتح</small></a>
+          <a href="https://moraja3a.netlify.app/" target="_blank" rel="noopener">العودة إلى موقع المراجعة <small>فتح</small></a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="resources">
+      <div class="section-title"><div><h3>مكتبة الموارد المنتقاة</h3><p>ابحث باسم الموقع أو نوع المورد أو كلمة مثل: الجهوي، فروض، جذاذات، فيديو.</p></div></div>
+      <div class="toolbar"><div class="search"><span class="icon">⌕</span><input id="searchInput" placeholder="ابحث في الموارد التعليمية…" autocomplete="off"></div><select class="select" id="sortSelect"><option value="featured">ترتيب مقترح</option><option value="official">الرسمي أولاً</option><option value="name">حسب الاسم</option></select></div>
+      <div class="chips" id="chips"></div>
+      <div class="cards" id="cards"></div>
+      <div class="empty" id="empty">لم يتم العثور على نتائج. جرّب كلمة أخرى أو اختر “الكل”.</div>
+    </section>
+
+    <section id="regional">
+      <div class="section-title"><div><h3>مسار الجهوي: ترتيب تربوي مضبوط</h3><p>إضافة بيداغوجية داخل التطبيق حتى لا تتحول الروابط إلى تصفح عشوائي.</p></div></div>
+      <div class="path">
+        <div class="path-card"><h4>التاريخ · الدورة الثانية</h4><div class="lessons">
+          <div class="lesson">ظاهرة الأنظمة الديكتاتورية: دراسة حالة النازية<small>مفاهيم: الديكتاتورية، النازية، الشمولية.</small></div>
+          <div class="lesson">الحرب العالمية الثانية: الأسباب والنتائج<small>اشتغال على الخطاطة والخريطة والنتائج.</small></div>
+          <div class="lesson">القضية الفلسطينية والصراع العربي الإسرائيلي<small>خط زمني، مفاهيم، وثائق.</small></div>
+          <div class="lesson">المغرب: الكفاح من أجل الاستقلال وإتمام الوحدة الترابية<small>المقاومة السياسية والمسلحة والوحدة الترابية.</small></div>
+          <div class="lesson">المراحل الكبرى لبناء الدولة المغربية الحديثة<small>المؤسسات، الديمقراطية، التنمية.</small></div>
+          <div class="lesson">ملف حول المقاومة المغربية<small>منهجية إنجاز ملف تربوي.</small></div>
+        </div></div>
+        <div class="path-card"><h4>الجغرافيا · الدورة الثانية</h4><div class="lessons">
+          <div class="lesson">الولايات المتحدة الأمريكية قوة عالمية<small>مظاهر القوة وعواملها وحدودها.</small></div>
+          <div class="lesson">اليابان قوة تكنولوجية<small>التنظيم، التكنولوجيا، التحديات.</small></div>
+          <div class="lesson">روسيا الاتحادية<small>المؤهلات الطبيعية والبشرية والاقتصادية.</small></div>
+          <div class="lesson">مصر نموذج تنموي عربي<small>المؤهلات، الصعوبات، المجهودات.</small></div>
+          <div class="lesson">نيجيريا نموذج تنموي إفريقي<small>درس أساسي ضمن الترتيب المعتمد.</small></div>
+          <div class="lesson">النهج الجغرافي<small>الوصف، التفسير، التعميم/الاستخلاص مع الوثائق.</small></div>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="teacher">
+      <div class="section-title"><div><h3>فضاء الأستاذ</h3><p>اقتراح استعمال عملي أثناء الحصة أو داخل موقع المراجعة.</p></div></div>
+      <div class="teacher-zone">
+        <div class="tool"><strong>قبل الحصة</strong><p>اختر موردًا رسميًا أو ملخصًا، ثم أرسل الرابط للتلاميذ عبر واتساب أو ضعه في صفحة الدرس.</p></div>
+        <div class="tool"><strong>أثناء الحصة</strong><p>استعمل فلاتر “فيديوهات” أو “امتحانات جهوية” لفتح مورد واحد فقط وتوجيه النقاش بدل التشتت.</p></div>
+        <div class="tool"><strong>قبل الجهوي</strong><p>ابدأ من “مسار الجهوي”، ثم انتقل إلى نماذج الامتحانات المصححة حسب الجهة والسنة.</p></div>
+      </div>
+    </section>
+
+    <section id="embed">
+      <div class="section-title"><div><h3>كود الإدماج في موقعك</h3><p>انسخ أحد الخيارين حسب طريقة اشتغالك على Netlify أو GitHub.</p></div></div>
+      <div class="path">
+        <div class="path-card"><h4>زر يفتح التطبيق</h4><pre class="copybox">&lt;a href=&quot;ijtima3iyat-3ac-portal.html&quot; class=&quot;btn&quot;&gt;
+  بوابة الاجتماعيات الثالثة إعدادي
+&lt;/a&gt;</pre></div>
+        <div class="path-card"><h4>إدماج داخل صفحة</h4><pre class="copybox">&lt;iframe src=&quot;ijtima3iyat-3ac-portal.html&quot;
+  style=&quot;width:100%;height:950px;border:0;border-radius:24px;&quot;
+  loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;</pre></div>
+      </div>
+    </section>
+
+    <footer class="footer"><div><b>بوابة الاجتماعيات الثالثة إعدادي</b><br><span>إعداد وتنظيم: الأستاذ أحمد بوعمود · نسخة قابلة للتطوير والإضافة</span></div><a class="btn btn-main" href="https://moraja3a.netlify.app/" target="_blank" rel="noopener">زيارة موقع المراجعة</a></footer>
+  </main>
+
+  <script>
+    const resources = [
+      {name:'TelmidTICE الرسمية', icon:'🏛️', url:'https://telmidtice.men.gov.ma/Home/ListCours?matiere=0018&nefstat=3A33142211&niveau=3A33', cat:['رسمي','دروس','تمارين'], quality:'أولوية عالية', desc:'منصة رسمية للدروس والملخصات والتمارين والامتحانات، مناسبة كبداية آمنة للتلميذ والأستاذ.', rank:1},
+      {name:'AlloSchool الاجتماعيات 3AC', icon:'📚', url:'https://www.alloschool.com/course/alijtmaaiat-althaltha-iadadi', cat:['دروس','فروض','ملخصات'], quality:'منظم', desc:'دروس التاريخ والجغرافيا والتربية على المواطنة مع فروض ونماذج متعددة حسب الدورة.', rank:2},
+      {name:'Moutamadris الامتحانات الجهوية', icon:'🎯', url:'https://moutamadris.ma/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7/', cat:['امتحانات جهوية','تصحيح'], quality:'مفيد للجهوي', desc:'نماذج امتحانات جهوية في الاجتماعيات مع التصحيح حسب الجهات، مناسبة للتدريب النهائي.', rank:3},
+      {name:'Jami3 Doros Maroc الامتحانات', icon:'🧾', url:'https://www.jami3dorosmaroc.com/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A/%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-pdf/', cat:['امتحانات جهوية','PDF'], quality:'تحميل مباشر', desc:'لائحة امتحانات جهوية موحدة في الاجتماعيات مع التصحيح بصيغة PDF.', rank:4},
+      {name:'TelmidTice دروس وتمارين', icon:'🧠', url:'https://telmidtice.com/cours-et-exercices-histoire-geo-3ac/', cat:['دروس','تمارين','ملخصات'], quality:'شامل', desc:'دروس وتمارين الاجتماعيات للثالثة إعدادي، مع تنظيم حسب المكونات والدورتين.', rank:5},
+      {name:'TelmidTice الامتحانات', icon:'✅', url:'https://telmidtice.com/examens-histoire-geo-3ac/', cat:['امتحانات جهوية','تدريب'], quality:'تدريب', desc:'مجموعة امتحانات الاجتماعيات للثالثة إعدادي للاستعداد للاختبارات المحلية والجهوية.', rank:6},
+      {name:'Moutamadris الفروض', icon:'✍️', url:'https://moutamadris.ma/%D9%81%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84/', cat:['فروض','تصحيح'], quality:'مراقبة مستمرة', desc:'فروض محروسة مصححة للدورتين، نافعة للمراجعة المرحلية قبل الاختبارات.', rank:7},
+      {name:'Hsaina فروض الاجتماعيات', icon:'📄', url:'https://www.hsaina.com/3college/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA/%D9%81%D8%B1%D9%88%D8%B6.html', cat:['فروض','تمارين'], quality:'نماذج متعددة', desc:'نماذج فروض محروسة في الاجتماعيات للثالثة إعدادي حسب الدورة والفرض.', rank:8},
+      {name:'Dyrassa الجذاذات', icon:'🗂️', url:'https://dyrassa.com/%D8%AC%D8%B0%D8%A7%D8%B0%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A5%D8%B9%D8%AF/', cat:['موارد الأستاذ','جذاذات'], quality:'للتحضير', desc:'جذاذات الاجتماعيات للسنة الثالثة إعدادي، نافعة للأستاذ في التحضير والتنظيم.', rank:9},
+      {name:'HistGeo جذاذات الدروس', icon:'🧭', url:'https://histgeo.net/fichiers/fiches.html', cat:['موارد الأستاذ','جذاذات'], quality:'مهني', desc:'فضاء لجذاذات منظمة لمادة الاجتماعيات في مستويات الثانوي الإعدادي.', rank:10},
+      {name:'Jami3 Doros Maroc الجذاذات', icon:'📁', url:'https://www.jami3dorosmaroc.com/%D8%AC%D8%B0%D8%A7%D8%B0%D8%A7%D8%AA-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB/', cat:['موارد الأستاذ','جذاذات'], quality:'مقررات', desc:'جذاذات حسب المقررات الدراسية المعتمدة مثل منار الاجتماعيات والنجاح في الاجتماعيات.', rank:11},
+      {name:'قائمة فيديوهات الدورة الثانية', icon:'▶️', url:'https://www.youtube.com/playlist?list=PLucEZnrIr-xDIHPELEAaJxU3MlbPUuKEe', cat:['فيديوهات','جهوي'], quality:'مرئي', desc:'قائمة فيديوهات لدروس الاجتماعيات الثالثة إعدادي الدورة الثانية، مفيدة للمراجعة السريعة.', rank:12},
+      {name:'تصحيح الجهوي 2025 بالفيديو', icon:'🎬', url:'https://www.youtube.com/playlist?list=PLbVm-_veDRGoqc1x4j4ERAqVsUXqStAYv', cat:['فيديوهات','تصحيح','امتحانات جهوية'], quality:'تطبيقي', desc:'قائمة تصحيح امتحانات جهوية حديثة بالفيديو، مفيدة لفهم منهجية الإجابة.', rank:13},
+      {name:'Doros 3AC جهوي فيديو', icon:'📺', url:'https://www.youtube.com/playlist?list=PLtpizkgY9Ae9SBZ4ylZGEiwy-VfQ6_vy4', cat:['فيديوهات','دروس','جهوي'], quality:'مراجعة', desc:'قائمة فيديوهات موجهة للجهوي في دروس الاجتماعيات الثالثة إعدادي.', rank:14}
+    ];
+    const categories = ['الكل','رسمي','دروس','فروض','امتحانات جهوية','فيديوهات','موارد الأستاذ'];
+    const cards = document.getElementById('cards'), chips = document.getElementById('chips'), input = document.getElementById('searchInput'), sortSelect = document.getElementById('sortSelect'), empty = document.getElementById('empty');
+    let active = 'الكل';
+    const favKey='ijtima3iyat3acFavs';
+    const getFavs=()=>JSON.parse(localStorage.getItem(favKey)||'[]');
+    const setFavs=(arr)=>{localStorage.setItem(favKey,JSON.stringify(arr));document.getElementById('favCount').textContent=arr.length};
+    document.getElementById('totalSites').textContent=resources.length; setFavs(getFavs());
+    chips.innerHTML = categories.map(c=>`<button class="chip ${c==='الكل'?'active':''}" data-cat="${c}">${c}</button>`).join('');
+    chips.addEventListener('click',e=>{if(!e.target.matches('.chip'))return;active=e.target.dataset.cat;document.querySelectorAll('.chip').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');render();});
+    input.addEventListener('input',render); sortSelect.addEventListener('change',render);
+    function render(){
+      const q=input.value.trim().toLowerCase(); const favs=getFavs(); let list=resources.filter(r=>{
+        const catOk=active==='الكل'||r.cat.includes(active)|| (active==='فيديوهات'&&r.cat.includes('فيديوهات'));
+        const hay=[r.name,r.desc,r.quality,...r.cat].join(' ').toLowerCase(); return catOk && (!q || hay.includes(q));
+      });
+      if(sortSelect.value==='official') list=list.sort((a,b)=>(b.cat.includes('رسمي')?1:0)-(a.cat.includes('رسمي')?1:0)||a.rank-b.rank);
+      else if(sortSelect.value==='name') list=list.sort((a,b)=>a.name.localeCompare(b.name,'ar'));
+      else list=list.sort((a,b)=>a.rank-b.rank);
+      cards.innerHTML=list.map(r=>`<article class="card" data-name="${r.name}"><div class="card-head"><div><div class="site-icon">${r.icon}</div><h4>${r.name}</h4></div><span class="quality">${r.quality}</span></div><p>${r.desc}</p><div class="tags">${r.cat.map(t=>`<span class="tag">${t}</span>`).join('')}</div><div class="card-actions"><a class="open" href="${r.url}" target="_blank" rel="noopener">فتح المورد</a><button class="fav ${favs.includes(r.name)?'saved':''}" title="حفظ في المفضلة" onclick="toggleFav('${r.name.replace(/'/g,"\\'")}')">★</button></div></article>`).join('');
+      empty.style.display=list.length?'none':'block';
+    }
+    function toggleFav(name){let favs=getFavs();favs=favs.includes(name)?favs.filter(x=>x!==name):[...favs,name];setFavs(favs);render();}
+    window.toggleFav=toggleFav; render();
+  </script>
+</body>
+</html>
