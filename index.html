@@ -123,9 +123,10 @@ button,input,select{font-family:inherit}
 /* مسار الجهوي */
 .path{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .pcard{background:var(--paper);border:1px solid var(--line-c);border-radius:var(--rad-lg);padding:26px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden}
-.pcard.hist::before,.pcard.geo::before{content:"";position:absolute;top:0;right:0;width:6px;height:100%}
+.pcard.hist::before,.pcard.geo::before,.pcard.civ::before,.pcard.meth::before{content:"";position:absolute;top:0;right:0;width:6px;height:100%}
 .pcard.hist::before{background:linear-gradient(var(--rust),var(--amber))}
 .pcard.geo::before{background:linear-gradient(var(--teal),var(--ink3))}
+.pcard.civ::before{background:#2669a5}.pcard.meth::before{background:#7957a8}
 .pcard h4{font-family:"Reem Kufi";color:var(--ink);font-size:1.28rem;margin-bottom:4px}
 .pcard .pcsub{color:var(--muted);font-size:.82rem;font-weight:600;margin-bottom:16px}
 .lessons{display:grid;gap:9px;counter-reset:l}
@@ -239,7 +240,7 @@ button,input,select{font-family:inherit}
     <div class="sec">
       <span class="kicker">المسار البيداغوجي</span>
       <h3>مسار الجهوي — ترتيب تربوي مضبوط</h3>
-      <p>اتّبع ترتيب الدروس بدل التصفّح العشوائي، حتى تصل للامتحان وأنت متمكّن.</p>
+      <p>الموسم 2026-2027: 16 درسا أساسيا، وملف داعم، وأربع محطات منهجية. <a href="https://rihla-jihawi.netlify.app/">ابدأ رحلة الجهوي (21 محطة)</a> أو <a href="https://moraja3a.netlify.app/">راجع المرجع الشامل</a>.</p>
     </div>
     <div class="path">
       <div class="pcard hist">
@@ -251,7 +252,7 @@ button,input,select{font-family:inherit}
           <div class="lesson"><div>القضية الفلسطينية والصراع العربي الإسرائيلي<small>خط زمني · مفاهيم · وثائق</small></div></div>
           <div class="lesson"><div>المغرب: الكفاح من أجل الاستقلال والوحدة الترابية<small>مقاومة سياسية ومسلحة</small></div></div>
           <div class="lesson"><div>المراحل الكبرى لبناء الدولة المغربية الحديثة<small>المؤسسات · الديمقراطية · التنمية</small></div></div>
-          <div class="lesson"><div>ملف حول المقاومة المغربية<small>منهجية إنجاز ملف تربوي</small></div></div>
+          <div class="lesson"><div>ملف حول المقاومة المغربية<small>نشاط داعم · منهجية إنجاز ملف تربوي</small></div></div>
         </div>
       </div>
       <div class="pcard geo">
@@ -266,6 +267,8 @@ button,input,select{font-family:inherit}
           <div class="lesson"><div>دراسة ظاهرة باعتماد النهج الجغرافي<small>الوصف · التفسير · التعميم</small></div></div>
         </div>
       </div>
+      <div class="pcard civ"><h4>🤝 التربية على المواطنة · الدورة الثانية</h4><div class="pcsub">خمسة دروس؛ محطة البرامج الإعلامية هي 17 في الرحلة</div><div class="lessons"><div class="lesson"><div>الحفاظ على التراث وتطويره<small>التراث · الحماية والتطوير</small></div></div><div class="lesson"><div>نحن والعالم نتقاسم الكرة الأرضية<small>البيئة · المسؤولية المشتركة</small></div></div><div class="lesson"><div>الحفاظ على الموارد الطبيعية: حقوقنا وحقوق الأجيال المقبلة<small>الماء والغابة · التنمية المستدامة</small></div></div><div class="lesson"><div>المغرب: حوار الأديان والسلم العالمي<small>التعايش · السلم</small></div></div><div class="lesson"><div>اقتراح برامج إعلامية تتوخى النهوض بقيم المواطنة<small>التصور · التخطيط · المذكرة المطلبية</small></div></div></div></div>
+      <div class="pcard meth"><h4>🧭 المنهجيات</h4><div class="pcsub">أربع محطات تدريبية في الرحلة</div><div class="lessons"><div class="lesson"><div>تحليل نص تاريخي</div></div><div class="lesson"><div>الوصف والتفسير الجغرافيان</div></div><div class="lesson"><div>كتابة موضوع مقالي</div></div><div class="lesson"><div>تقنيات الرسم المبياني</div></div></div></div>
     </div>
   </section>
 
